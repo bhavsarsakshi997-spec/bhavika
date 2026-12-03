@@ -74,15 +74,21 @@ The report has a clean **dark theme**, a custom landing page, and button-based n
 
 The report contains **3 pages**:
 
-### 1️⃣ Home Page
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=1.+Home+Page" alt="Home Page"/>
+</div>
 The landing page of the report, with a full-screen background image and **navigation buttons** that take you to the other pages:
 - **Sales Dashboard**
 - **Order Dashboard**
 
-### 2️⃣ Sales Dashboard
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=2.+Sales+Dashboard" alt="Sales Dashboard"/>
+</div>
 The main analytics page, titled **"Superstore Sales Dataset"**. It combines KPI cards, charts and slicers on a single canvas so you can explore sales performance at a glance.
 
-### 3️⃣ Order Details
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=3.+Order+Details" alt="Order Details"/>
+</div>
 A detailed, order-level page ("Order Detail") with a large table so you can drill into individual transactions.
 
 ---
