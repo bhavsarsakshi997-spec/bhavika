@@ -75,19 +75,19 @@ The report has a clean **dark theme**, a custom landing page, and button-based n
 The report contains **3 pages**:
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B2C,50:6C2BD9,100:C084FC&height=90&section=header&text=1.%20Home%20Page&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=40" alt="Home Page"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=1.+Home+Page" alt="Home Page"/>
 </div>
 The landing page of the report, with a full-screen background image and **navigation buttons** that take you to the other pages:
 - **Sales Dashboard**
 - **Order Dashboard**
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B2C,50:6C2BD9,100:C084FC&height=90&section=header&text=2.%20Sales%20Dashboard&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=40" alt="Sales Dashboard"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=2.+Sales+Dashboard" alt="Sales Dashboard"/>
 </div>
 The main analytics page, titled **"Superstore Sales Dataset"**. It combines KPI cards, charts and slicers on a single canvas so you can explore sales performance at a glance.
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B2C,50:6C2BD9,100:C084FC&height=90&section=header&text=3.%20Order%20Details&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=40" alt="Order Details"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=45&lines=3.+Order+Details" alt="Order Details"/>
 </div>
 A detailed, order-level page ("Order Detail") with a large table so you can drill into individual transactions.
 
