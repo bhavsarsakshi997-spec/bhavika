@@ -1,7 +1,3 @@
-# bhavika
-
-
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B2C,50:6C2BD9,100:C084FC&height=240&section=header&text=Superstore%20Sales%20Dashboard&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Built%20with%20Power%20BI&descSize=22&descAlignY=58" alt="Superstore Sales Dashboard"/>
@@ -19,7 +15,7 @@
 
 <a name="toc"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Table%20of%20Contents&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Table of Contents"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Table+of+Contents" alt="Table of Contents"/>
 </div>
 
 - [Overview](#overview)
@@ -39,7 +35,7 @@
 
 <a name="overview"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Overview&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Overview"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Overview" alt="Overview"/>
 </div>
 
 This project is an interactive **Sales Dashboard built in Microsoft Power BI** using the popular **Superstore** sample dataset.
@@ -58,7 +54,7 @@ The report has a clean **dark theme**, a custom landing page, and button-based n
 
 <a name="dataset"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Dataset&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Dataset"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Dataset" alt="Dataset"/>
 </div>
 
 | Detail | Info |
@@ -73,7 +69,7 @@ The report has a clean **dark theme**, a custom landing page, and button-based n
 
 <a name="pages"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Dashboard%20Pages&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Dashboard Pages"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Dashboard+Pages" alt="Dashboard Pages"/>
 </div>
 
 The report contains **3 pages**:
@@ -93,7 +89,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="kpis"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Key%20Metrics%20(KPIs)&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Key Metrics (KPIs)"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Key+Metrics+(KPIs)" alt="Key Metrics (KPIs)"/>
 </div>
 
 | KPI Card | Based on |
@@ -107,7 +103,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="visuals"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Visuals%20Used&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Visuals Used"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Visuals+Used" alt="Visuals Used"/>
 </div>
 
 | Visual | What it shows |
@@ -123,7 +119,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="interactivity"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Interactivity&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Interactivity"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Interactivity" alt="Interactivity"/>
 </div>
 
 - ✅ **Slicers** for Category and Region: click to filter the whole dashboard page
@@ -135,7 +131,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="design"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Design%20%26%20Theme&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Design & Theme"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Design+%26+Theme" alt="Design & Theme"/>
 </div>
 
 - **Theme:** Dark custom theme (`ReportThemeDark`) on top of the Fluent 2 base theme
@@ -155,7 +151,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="screenshots"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Screenshots&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Screenshots"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Screenshots" alt="Screenshots"/>
 </div>
 
 > 📌 *Add your screenshots to a `/screenshots` folder and update the links below.*
@@ -168,7 +164,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="how-to-open"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=How%20to%20Open%20This%20Project&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="How to Open This Project"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=How+to+Open+This+Project" alt="How to Open This Project"/>
 </div>
 
 1. **Download** or clone this repository
@@ -183,7 +179,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="structure"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Project%20Structure&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Project Structure"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Project+Structure" alt="Project Structure"/>
 </div>
 
 ```
@@ -197,7 +193,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="tools"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Tools%20%26%20Skills&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Tools & Skills"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Tools+%26+Skills" alt="Tools & Skills"/>
 </div>
 
 - **Microsoft Power BI Desktop**
@@ -210,7 +206,7 @@ A detailed, order-level page ("Order Detail") with a large table so you can dril
 
 <a name="author"></a>
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B2C,100:6C2BD9&height=70&section=header&text=Author&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" alt="Author"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=1500&color=C084FC&center=true&vCenter=true&repeat=true&width=600&height=60&lines=Author" alt="Author"/>
 </div>
 
 <div align="center">
